@@ -1,3 +1,29 @@
+<p align="center">
+  <a href="https://atlasmedya.net">
+    <img src="https://img.shields.io/badge/ATLAS-Medya-blue?style=for-the-badge&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJMMyAyMGgxOEwxMiAyem0wIDRsNiAxMkg2bDYtMTJ6Ii8+PC9zdmc+" alt="ATLAS Medya">
+  </a>
+  <a href="https://github.com/ATLASxDevx">
+    <img src="https://img.shields.io/badge/GitHub-ATLASxDevx-181717?style=for-the-badge&amp;logo=github" alt="GitHub">
+  </a>
+  <a href="https://github.com/ATLASxDevx/app-store-screenshots/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+  </a>
+  <a href="https://github.com/ATLASxDevx/app-store-screenshots">
+    <img src="https://img.shields.io/badge/Fork-app--store--screenshots-orange?style=for-the-badge&amp;logo=git" alt="Fork">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Turkish localization, enhanced documentation</strong>
+</p>
+
+---
+
+> **Built on top of [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)**
+> Original project by [Parth Jadhav](https://github.com/ParthJadhav). This fork is maintained by [ATLAS](https://github.com/ATLASxDevx) at [atlasmedya.net](https://atlasmedya.net).
+
+---
+
 [![bloom-banner-01-light-tags-1500x500](https://github.com/user-attachments/assets/31139b9d-1b89-44e8-b563-5bb7ba150b7b)](https://bloom.parthjadhav.com)
 
 ### NOTE: MAKE SURE TO USE 6.1 INCH simulator to capture starting screenshots
@@ -30,7 +56,7 @@ A skill for AI-powered coding agents (Claude Code, Cursor, Windsurf, etc.) that 
 ### Using npx skills (recommended)
 
 ```bash
-npx skills add ParthJadhav/app-store-screenshots
+npx skills add ATLASxDevx/app-store-screenshots
 ```
 
 This works with Claude Code, Cursor, Windsurf, OpenCode, Codex, and [40+ other agents](https://github.com/vercel-labs/skills#available-agents).
@@ -38,19 +64,19 @@ This works with Claude Code, Cursor, Windsurf, OpenCode, Codex, and [40+ other a
 Install globally (available across all projects):
 
 ```bash
-npx skills add ParthJadhav/app-store-screenshots -g
+npx skills add ATLASxDevx/app-store-screenshots -g
 ```
 
 Install for a specific agent:
 
 ```bash
-npx skills add ParthJadhav/app-store-screenshots -a claude-code
+npx skills add ATLASxDevx/app-store-screenshots -a claude-code
 ```
 
 ### Manual (git clone)
 
 ```bash
-git clone https://github.com/ParthJadhav/app-store-screenshots ~/.claude/skills/app-store-screenshots
+git clone https://github.com/ATLASxDevx/app-store-screenshots ~/.claude/skills/app-store-screenshots
 ```
 
 ## Usage
@@ -249,6 +275,90 @@ Contributions are welcome, especially around:
 - cross-agent compatibility
 
 If you want to contribute, start with `CONTRIBUTING.md`. Bug reports and feature requests also have issue templates now to make reproduction and review easier.
+
+---
+
+## Turkce Kurulum Rehberi
+
+Bu proje, iOS uygulamalari icin App Store ekran goruntuleri olusturmaya yarayan bir AI becerisidir (skill). Claude Code, Cursor, Windsurf gibi AI kodlama araclariyla calisir.
+
+### Ne Yapar?
+
+- Uygulamanizin markasi, ozellikleri ve stil tercihleri hakkinda sorular sorar
+- Minimal bir Next.js projesi olusturur (veya mevcut bir projede calisir)
+- Her ekran goruntusunu bir **reklam** olarak tasarlar
+- App Store icin kanitlanmis metin kaliplari kullanarak etkileyici metinler yazar
+- Tam cozunurluklu ekran goruntulerini dahili iPhone mockup ile render eder
+- Apple'in gerektirdigi 4 boyutta PNG olarak disari aktarir (6.9", 6.5", 6.3", 6.1")
+
+### Kurulum
+
+#### npx skills ile (onerilen)
+
+```bash
+npx skills add ATLASxDevx/app-store-screenshots
+```
+
+#### Global kurulum (tum projelerde kullanilabilir)
+
+```bash
+npx skills add ATLASxDevx/app-store-screenshots -g
+```
+
+#### Belirli bir ajan icin kurulum
+
+```bash
+npx skills add ATLASxDevx/app-store-screenshots -a claude-code
+```
+
+#### Manuel kurulum (git clone)
+
+```bash
+git clone https://github.com/ATLASxDevx/app-store-screenshots ~/.claude/skills/app-store-screenshots
+```
+
+### Kullanim
+
+Kurulumdan sonra, Claude Code'a su sekilde sorabilirsiniz:
+
+```
+> Uygulamam icin App Store ekran goruntuleri olustur
+```
+
+Claude, ekran goruntuleriniz, marka renkleriniz, yazi tipi, ozellikler, stil yonu ve slayt sayisi hakkinda sorular soracaktir.
+
+### Ornek Istemler
+
+#### Aliskanlik takipcisi
+
+```text
+Aliskanlik takipci uygulamam icin App Store ekran goruntuleri olustur.
+Uygulama, insanlarin basit gunluk rutinlerle tutarli kalmasina yardimci olur.
+6 slayt, temiz/minimal stil, sicak notr renkler ve sakin premium bir his istiyorum.
+```
+
+#### Finans uygulamasi
+
+```text
+Kisisel finans uygulamam icin App Store ekran goruntuleri olustur.
+Uygulamanin ana gucleri hizli harcama kaydi, net aylik trendler ve paylasilan butcelerdir.
+Keskin, modern bir stil, yuksek kontrast ve 7 slayt istiyorum.
+```
+
+### Gereksinimler
+
+- Node.js 18+
+- bun, pnpm, yarn veya npm'den biri (otomatik algilanir, bun tercih edilir)
+
+---
+
+## Credits
+
+Built on top of [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) by [Parth Jadhav](https://github.com/ParthJadhav).
+
+This fork by [ATLAS](https://github.com/ATLASxDevx) ([atlasmedya.net](https://atlasmedya.net)) adds:
+- Turkish localization, enhanced documentation
+- ATLAS branding and customized install paths
 
 ## License
 
